@@ -1,0 +1,55 @@
+# Changes from Drawpile 2.1
+
+This page tries to list the interesting stuff that changed since Drawpile 2.1. If you've been using Drawpile before, it should help get you up to speed with what's new and different.
+
+Work in progress.
+
+## Compatibility
+
+Drawpile 2.2 is compatible with Drawpile 2.1 *servers*, so you can host sessions in the same places as you're used to. *Clients* can't be mixed though, so you can't join a 2.1 session with 2.2 or vice-versa.
+
+Drawpile 2.2 saves its configuration in a different place than 2.1, so you can use both without them interfering with each other.
+
+## Performance
+
+It takes advantage of multiple CPU cores, so it should run as well as save and load files faster than 2.1 did.
+
+## No More Blending Artifacts
+
+The color channels now have more bits, making them more accurate. That means they don't create weird artifacts anymore when blending or dealing with low opacity.
+
+## Theme
+
+We now use the same theme on all platforms by default that's based on Krita's dark theme. It now doesn't look like it's straight out of 1995 on Windows anymore. You can still get the old theme (and several new ones!) in Edit > Preferences.
+
+## Layouts
+
+There's a new dialog in View > Layouts... where you can save and restore dock layouts. It provides several sensible defaults taken from other drawing programs and some Drawpile users. The default layout has also been reworked to fit better on small screens.
+
+## Docks
+
+The Docks have been reworked so that they can be made smaller than before. The color dock with its three inner tabs has been split into three docks that can be arranged freely. You can hold <kbd>Shift</kbd> to hide the controls at the top of the dockers so that you can drag them around. The docks also now no longer resize themselves when you hit <kbd>Tab</kbd> to hide and unhide them.
+
+## Tablet-Friendly Controls
+
+## Layer Folders
+
+## MyPaint Brushes
+
+## More Blend Modes
+
+With favorites such as Screen, Overlay, Hard Light, Soft Light, Linear Burn, Linear Light, Hue, Saturation, Luminosity, Color and Erase.
+
+## Reworked Canvas Shortcuts
+
+You can now freely assign stuff like zoom, pan or brush resize to different shortcuts, rather than having a fixed set of options.
+
+There's some new defaults here too. You no longer have to hold <kbd>Ctrl</kbd> to zoom, just scrolling is enough. You can change your brush size by holding <kbd>Shift</kbd>, putting the pen down and moving it left and right (<kbd>Shift</kbd> plus middle click and moving up and down still works though.)
+
+## Animation Timeline
+
+## Proper Onion Skin Settings
+
+## Flood Fill Feathering
+
+## Improved Color Picker
