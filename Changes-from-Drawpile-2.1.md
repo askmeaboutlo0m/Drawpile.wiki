@@ -35,8 +35,8 @@ There's a new dialog in View > Layouts... where you can save and restore dock la
 The Docks have been reworked in various ways:
 
 * Docks no longer resize themselves randomly when you hit <kbd>Tab</kbd> to hide and unhide them.
-* Redesigned so that they make better use of their space and can be made smaller than before.
-* The color dock with its three inner tabs has been split into three docks that can be arranged freely.
+* They have been redesigned so that they make better use of their space and can be made smaller than before.
+* The color dock with its three inner tabs has been split into three separate docks that can be arranged freely.
 * You can hold <kbd>Shift</kbd> to hide the controls at the top of the dockers so that you can drag them around (if you find that annoying, it can be turned off by unchecking View > Docks > Hold Shift to Arrange.)
 * You can make dockers floating-only by right-clicking at their top bar and turning off Dockable by Dragging.
 
@@ -77,6 +77,8 @@ If you're used to software where right-click is the color picker, you can set th
 ## Animation Timeline
 
 There's a proper manual timeline now, where you can freely assign which layers should be visible on each frame, rather than being restricted to each layer being a frame.
+
+![image](https://user-images.githubusercontent.com/13625824/218278921-c4e38b3f-f7dd-4a98-af59-dfacd484f716.png)
 
 ## Proper Onion Skin Settings
 
