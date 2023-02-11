@@ -20,15 +20,23 @@ The color channels now have more bits, making them more accurate. That means the
 
 We now use the same theme on all platforms by default that's based on Krita's dark theme. It now doesn't look like it's straight out of 1995 on Windows anymore. You can still get the old theme (and several new ones!) in Edit > Preferences.
 
+![image](https://user-images.githubusercontent.com/13625824/218250874-26d1a46c-5b76-458a-9662-fdfc8c1ff5d1.png)
+
 ## Layouts
 
 There's a new dialog in View > Layouts... where you can save and restore dock layouts. It provides several sensible defaults taken from other drawing programs and some Drawpile users. The default layout has also been reworked to fit better on small screens.
+
+![image](https://user-images.githubusercontent.com/13625824/218250832-0e77441b-c622-4cae-afa1-93db3eab0263.png)
 
 ## Docks
 
 The Docks have been reworked so that they can be made smaller than before. The color dock with its three inner tabs has been split into three docks that can be arranged freely. You can hold <kbd>Shift</kbd> to hide the controls at the top of the dockers so that you can drag them around. The docks also now no longer resize themselves when you hit <kbd>Tab</kbd> to hide and unhide them.
 
 ## Tablet-Friendly Controls
+
+Sliders have been replaced with Krita's tablet-friendly versions. You can use your pen to click into them to change their position instead of having to catch them by their handle. You can edit the number directly either by clicking on them and starting to type or by right-clicking into them.
+
+![image](https://user-images.githubusercontent.com/13625824/218250939-6cb237ae-a2e7-4872-b9ea-d0e5db647ead.png)
 
 ## Layer Folders
 
