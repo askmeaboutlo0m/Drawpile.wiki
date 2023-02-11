@@ -16,6 +16,8 @@ It takes advantage of multiple CPU cores, so it should run as well as save and l
 
 The color channels now have more bits, making them more accurate. That means they don't create weird artifacts anymore when blending or dealing with low opacity.
 
+![image](https://user-images.githubusercontent.com/13625824/218276686-b843fc55-f63b-44ce-8223-3bb992b15956.png)
+
 ## Theme
 
 We now use the same theme on all platforms by default that's based on Krita's dark theme. It now doesn't look like it's straight out of 1995 on Windows anymore. You can still get the old theme (and several new ones!) in Edit > Preferences.
@@ -30,7 +32,13 @@ There's a new dialog in View > Layouts... where you can save and restore dock la
 
 ## Docks
 
-The Docks have been reworked so that they can be made smaller than before. The color dock with its three inner tabs has been split into three docks that can be arranged freely. You can hold <kbd>Shift</kbd> to hide the controls at the top of the dockers so that you can drag them around. The docks also now no longer resize themselves when you hit <kbd>Tab</kbd> to hide and unhide them.
+The Docks have been reworked in various ways:
+
+* Docks no longer resize themselves randomly when you hit <kbd>Tab</kbd> to hide and unhide them.
+* Redesigned so that they make better use of their space and can be made smaller than before.
+* The color dock with its three inner tabs has been split into three docks that can be arranged freely.
+* You can hold <kbd>Shift</kbd> to hide the controls at the top of the dockers so that you can drag them around (if you find that annoying, it can be turned off by unchecking View > Docks > Hold Shift to Arrange.)
+* You can make dockers floating-only by right-clicking at their top bar and turning off Dockable by Dragging.
 
 ## Tablet-Friendly Controls
 
@@ -56,6 +64,20 @@ There's some new defaults here too. You no longer have to hold <kbd>Ctrl</kbd> t
 
 ## Proper Onion Skin Settings
 
+There's a proper onion skins docker now, which lets you adjust the opacity of every skin as well as the colors of the frames above and below. To turn on onion skin view mode, use View > Layer View Mode > Onion Skin (or hit <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd>.)
+
+![image](https://user-images.githubusercontent.com/13625824/218277251-2e69110c-42ff-49b4-bc8c-532f668370df.png)
+
 ## Flood Fill Feathering
 
 ## Improved Color Picker
+
+## Local Canvas Backgrounds
+
+You can now change the canvas background for yourself if you don't like the one the session is using. This is useful when the session background is a blinding white and you want to bring it down to a reasonable gray for yourself. Or vice-versa.
+
+![image](https://user-images.githubusercontent.com/13625824/218276851-9b7aa3a0-ea5b-439d-a889-d584e4e6e40c.png)
+
+## Improved Brush Size Scaling
+
+Hitting <kbd>[</kbd> and <kbd>]</kbd> now changes the brush size exponentially, rather than at a fixed amount, so that you don't have to mash the button so much at larger sizes.
