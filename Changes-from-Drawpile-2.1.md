@@ -1,5 +1,3 @@
-# Changes from Drawpile 2.1
-
 This page tries to list the interesting stuff that changed since Drawpile 2.1. If you've been using Drawpile before, it should help get you up to speed with what's new and different.
 
 Work in progress.
